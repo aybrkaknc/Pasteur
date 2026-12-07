@@ -25,6 +25,7 @@ Pasteur copies selected text to the clipboard and offers search, highlights and 
 | **Automatic copy** | Selected text is copied as soon as you release the mouse or finish a keyboard selection. Turn it off to get a Copy button instead. |
 | **Text fields** | Copy selections inside inputs and textareas too (optional). Password fields are never copied. |
 | **Quick search** | Search the selection with Google, DuckDuckGo, Bing or Yandex from the bubble. |
+| **Translation** | The translate button on the bubble opens a small card with the DeepL translation. The source language is detected; pick the target (15 languages) in the settings. You add your own DeepL API key (a free key gives 500k characters/month). Text is sent to DeepL only when you press Translate. |
 | **Highlights** | Mark text in yellow, green, pink or blue. Highlights are saved per page and come back when you return. |
 | **Highlight navigation** | Jump between the highlights of a page with up/down buttons, with a position counter. |
 | **Links** | When the selection contains a link, the bubble offers "copy text" or "copy link". Nothing is copied silently. |

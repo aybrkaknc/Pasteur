@@ -19,6 +19,23 @@
     </div>
   </section>
 
+  <section id="translateCard" class="card">
+    <label>
+      <span class="sub" data-i18n="trLangLabel"></span>
+      <select id="trLang"></select>
+    </label>
+    <div id="trSetup" class="full" hidden>
+      <div class="sub" data-i18n="trKeyHint"></div>
+      <input type="password" id="trKey" autocomplete="off" spellcheck="false" data-i18n-label="trKeyLabel">
+      <button id="trSave" class="btn full" data-i18n="trSave"></button>
+    </div>
+    <div id="trSaved" class="row full" hidden>
+      <span class="sub" data-i18n="trKeySaved"></span>
+      <button id="trRemoveKey" class="btn" data-i18n="trRemoveKey"></button>
+    </div>
+    <div id="trMsg" class="sub" role="alert" hidden></div>
+  </section>
+
   <section class="card site">
     <div>
       <div class="label" data-i18n="popupDisableSite"></div>
@@ -139,6 +156,7 @@
   <script src="popup/highlights.js"></script>
   <script src="popup/site.js"></script>
   <script src="popup/unlock.js"></script>
+  <script src="popup/translate.js"></script>
   <script src="popup/main.js"></script>
 </body>
 </html>

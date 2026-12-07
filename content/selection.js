@@ -97,6 +97,7 @@ let lastPointer = null; // Mouse position of the last mouse selection, null for 
 document.addEventListener('mousedown', () => { mouseIsDown = true; });
 document.addEventListener('mouseup', (e) => {
   mouseIsDown = false;
+  if (translateCard && e.composedPath().includes(translateCard)) return;
   lastPointer = { x: e.clientX, y: e.clientY };
   clearTimeout(selectionTimeout);
   handleSelection();

@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Translate (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "Enter your DeepL API key (a free key gives 500k characters/month). The key stays on this device; text is sent to DeepL only when you press Translate."
+  },
+  "trKeyLabel": {
+    "message": "DeepL API key"
+  },
+  "trSave": {
+    "message": "Save"
+  },
+  "trLangLabel": {
+    "message": "Target language"
+  },
+  "trAction": {
+    "message": "Translate"
+  },
+  "trRemoveKey": {
+    "message": "Remove key"
+  },
+  "trErrPermission": {
+    "message": "DeepL access was not granted. Try again from the Pasteur toolbar icon."
+  },
+  "trErrInvalidKey": {
+    "message": "The API key is invalid."
+  },
+  "trErrQuota": {
+    "message": "Monthly character quota used up."
+  },
+  "trErrTooMany": {
+    "message": "Too many requests, wait a moment."
+  },
+  "trErrNetwork": {
+    "message": "Network error, check your connection."
+  },
+  "trErrFailed": {
+    "message": "Translation failed."
+  },
+  "trKeySaved": {
+    "message": "Key saved."
+  },
+  "trNoKey": {
+    "message": "Add your DeepL API key in the settings first."
+  },
+  "trOpenSettings": {
+    "message": "Open settings"
+  },
+  "trLoading": {
+    "message": "Translating…"
+  },
+  "trClose": {
+    "message": "Close"
   }
 }

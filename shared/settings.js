@@ -16,7 +16,8 @@ const DEFAULT_SETTINGS = {
   // custom: bubble top-center relative to the selection's top-center, in px
   offsetX: 0,
   offsetY: -50,
-  highlightColor: 'yellow'
+  highlightColor: 'yellow',
+  translateTarget: 'TR' // DeepL target language code; the API key is kept in storage.local, not here
 };
 
 // Solid colors for the UI (pen icon, color dots); page paint colors are in highlight.css

@@ -15,7 +15,7 @@ const BUBBLE_STYLES = `
     transition: opacity 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
                 transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     pointer-events: auto;
-    box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.35);
     border: 1px solid rgba(255, 255, 255, 0.15);
     display: flex;
     align-items: center;
@@ -197,4 +197,83 @@ const PANEL_STYLES = `
   #pasteur-arrow.open { opacity: 1; }
 `;
 
-const NOTIF_STYLES = BUBBLE_STYLES + PEN_MENU_STYLES + TOUCH_STYLES + PANEL_STYLES;
+// Translation card under (or above) the bubble
+const TRANSLATE_STYLES = `
+  .tr-card {
+    position: fixed;
+    width: min(320px, calc(100vw - 16px));
+    box-sizing: border-box;
+    padding: 8px 12px;
+    color: #ffffff;
+    background: #1a1c1e;
+    border: 2px solid #378add;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3), 0 20px 44px rgba(0, 0, 0, 0.48);
+    font: 14px/1.5 -apple-system, system-ui, sans-serif;
+    text-align: left;
+    z-index: 2147483647;
+  }
+  /* Marks linking the card to the translated text */
+  .tr-group { position: fixed; pointer-events: none; z-index: 2147483647; }
+  .tr-group > * { position: absolute; box-sizing: border-box; }
+  .tr-group > span { white-space: pre; }
+  .tr-frame { border: 2px solid #378add; border-radius: 6px; }
+  .tr-edge { background: #378add; border-radius: 8px; }
+  .tr-fill { border-radius: 6px; }
+  .tr-lifted {
+    transform: scale(var(--tr-scale));
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+    animation: tr-lift 0.2s ease-out;
+  }
+  @keyframes tr-lift { from { transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .tr-lifted { animation: none; } }
+  /* While translating the page is dimmed; the text, the card and the bubble stay lit */
+  .tr-dim {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+    z-index: 2147483646;
+  }
+  #pasteur-notif.translating { box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3), 0 12px 28px rgba(0, 0, 0, 0.45); }
+  .tr-diamond {
+    position: fixed;
+    width: 12px;
+    height: 12px;
+    background: #378add;
+    transform: rotate(45deg);
+    pointer-events: none;
+    z-index: 2147483647;
+  }
+  .tr-leader {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 2147483646;
+  }
+  .tr-leader path { fill: none; stroke: #378add; stroke-width: 2; stroke-dasharray: 5 4; }
+  .tr-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .tr-langs { font-size: 12px; color: rgba(255, 255, 255, 0.6); }
+  .tr-body { max-height: 40vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; margin: 4px 0; }
+  .tr-body.tr-error { color: #ff8a80; }
+  .tr-foot { display: flex; justify-content: flex-end; }
+  .tr-open {
+    font: inherit;
+    font-size: 12px;
+    padding: 4px 10px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+`;
+
+const NOTIF_STYLES = BUBBLE_STYLES + PEN_MENU_STYLES + TOUCH_STYLES + PANEL_STYLES + TRANSLATE_STYLES;

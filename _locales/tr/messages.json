@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Çeviri (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "DeepL API anahtarını gir (ücretsiz anahtar ayda 500 bin karakter). Anahtar yalnızca bu cihazda saklanır; metin sadece Çevir'e basınca DeepL'e gönderilir."
+  },
+  "trKeyLabel": {
+    "message": "DeepL API anahtarı"
+  },
+  "trSave": {
+    "message": "Kaydet"
+  },
+  "trLangLabel": {
+    "message": "Hedef dil"
+  },
+  "trAction": {
+    "message": "Çevir"
+  },
+  "trRemoveKey": {
+    "message": "Anahtarı sil"
+  },
+  "trErrPermission": {
+    "message": "DeepL erişim izni verilmedi. Araç çubuğundaki Pasteur simgesinden tekrar dene."
+  },
+  "trErrInvalidKey": {
+    "message": "API anahtarı geçersiz."
+  },
+  "trErrQuota": {
+    "message": "Aylık karakter kotası doldu."
+  },
+  "trErrTooMany": {
+    "message": "Çok fazla istek, biraz bekle."
+  },
+  "trErrNetwork": {
+    "message": "Ağ hatası, bağlantını kontrol et."
+  },
+  "trErrFailed": {
+    "message": "Çeviri başarısız."
+  },
+  "trKeySaved": {
+    "message": "Anahtar kayıtlı."
+  },
+  "trNoKey": {
+    "message": "Çeviri için önce ayarlardan DeepL API anahtarını ekle."
+  },
+  "trOpenSettings": {
+    "message": "Ayarları aç"
+  },
+  "trLoading": {
+    "message": "Çevriliyor…"
+  },
+  "trClose": {
+    "message": "Kapat"
   }
 }

@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Traduire (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "Saisis ta clé API DeepL (une clé gratuite offre 500 000 caractères/mois). La clé reste sur cet appareil ; le texte n'est envoyé à DeepL que lorsque tu cliques sur Traduire."
+  },
+  "trKeyLabel": {
+    "message": "Clé API DeepL"
+  },
+  "trSave": {
+    "message": "Enregistrer"
+  },
+  "trLangLabel": {
+    "message": "Langue cible"
+  },
+  "trAction": {
+    "message": "Traduire"
+  },
+  "trRemoveKey": {
+    "message": "Supprimer la clé"
+  },
+  "trErrPermission": {
+    "message": "L'accès à DeepL n'a pas été accordé. Réessaie depuis l'icône Pasteur de la barre d'outils."
+  },
+  "trErrInvalidKey": {
+    "message": "La clé API est invalide."
+  },
+  "trErrQuota": {
+    "message": "Quota mensuel de caractères épuisé."
+  },
+  "trErrTooMany": {
+    "message": "Trop de requêtes, patiente un instant."
+  },
+  "trErrNetwork": {
+    "message": "Erreur réseau, vérifie ta connexion."
+  },
+  "trErrFailed": {
+    "message": "Échec de la traduction."
+  },
+  "trKeySaved": {
+    "message": "Clé enregistrée."
+  },
+  "trNoKey": {
+    "message": "Ajoute d'abord ta clé API DeepL dans les réglages."
+  },
+  "trOpenSettings": {
+    "message": "Ouvrir les réglages"
+  },
+  "trLoading": {
+    "message": "Traduction…"
+  },
+  "trClose": {
+    "message": "Fermer"
   }
 }

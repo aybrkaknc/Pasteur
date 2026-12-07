@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Traducir (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "Introduce tu clave API de DeepL (una clave gratuita ofrece 500 000 caracteres/mes). La clave se queda en este dispositivo; el texto solo se envía a DeepL cuando pulsas Traducir."
+  },
+  "trKeyLabel": {
+    "message": "Clave API de DeepL"
+  },
+  "trSave": {
+    "message": "Guardar"
+  },
+  "trLangLabel": {
+    "message": "Idioma de destino"
+  },
+  "trAction": {
+    "message": "Traducir"
+  },
+  "trRemoveKey": {
+    "message": "Eliminar clave"
+  },
+  "trErrPermission": {
+    "message": "No se concedió acceso a DeepL. Inténtalo desde el icono de Pasteur en la barra de herramientas."
+  },
+  "trErrInvalidKey": {
+    "message": "La clave API no es válida."
+  },
+  "trErrQuota": {
+    "message": "Cuota mensual de caracteres agotada."
+  },
+  "trErrTooMany": {
+    "message": "Demasiadas solicitudes, espera un momento."
+  },
+  "trErrNetwork": {
+    "message": "Error de red, revisa tu conexión."
+  },
+  "trErrFailed": {
+    "message": "La traducción falló."
+  },
+  "trKeySaved": {
+    "message": "Clave guardada."
+  },
+  "trNoKey": {
+    "message": "Añade primero tu clave API de DeepL en los ajustes."
+  },
+  "trOpenSettings": {
+    "message": "Abrir ajustes"
+  },
+  "trLoading": {
+    "message": "Traduciendo…"
+  },
+  "trClose": {
+    "message": "Cerrar"
   }
 }

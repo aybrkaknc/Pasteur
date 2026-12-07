@@ -47,8 +47,11 @@ function choosePanelSide(b) {
   return { side, left, top, maxHeight };
 }
 
+let panelContentHeight = 480; // Last height reported by the panel's page
+
 // Only the height changes after opening; the edge facing the bubble stays put.
 function placePanel(contentHeight) {
+  panelContentHeight = contentHeight;
   const b = notificationElement.getBoundingClientRect();
   const h = Math.min(contentHeight, panelBox.maxHeight);
   let top;
@@ -106,6 +109,18 @@ function openSettingsPanel() {
       arrow.classList.add('open');
     });
   }, { once: true });
+}
+
+// The window changed size: the side of the bubble with room may be another one now
+function relayoutSettingsPanel() {
+  if (!settingsFrame) return;
+  panelBox = choosePanelSide(notificationElement.getBoundingClientRect());
+  panelSide = panelBox.side;
+  for (const el of [settingsFrame, settingsArrow]) {
+    el.classList.remove('side-below', 'side-above', 'side-right', 'side-left');
+    el.classList.add(`side-${panelSide}`);
+  }
+  placePanel(panelContentHeight);
 }
 
 function closeSettingsPanel() {

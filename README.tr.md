@@ -25,6 +25,7 @@ Pasteur, seçtiğiniz metni panoya kopyalar ve seçiminizin yanındaki küçük 
 | **Otomatik kopyalama** | Fareyi bıraktığınızda ya da klavyeyle seçimi bitirdiğinizde metin hemen kopyalanır. Kapatırsanız bunun yerine Kopyala düğmesi çıkar. |
 | **Metin alanları** | Input ve textarea içindeki seçimleri de kopyalayabilirsiniz (isteğe bağlı). Şifre alanları asla kopyalanmaz. |
 | **Hızlı arama** | Baloncuktan seçili metni Google, DuckDuckGo, Bing veya Yandex ile arayın. |
+| **Çeviri** | Baloncuktaki çevir düğmesi DeepL çevirisini küçük bir kartta açar. Kaynak dil otomatik algılanır; hedef dili (15 dil) ayarlardan seçersiniz. Kendi DeepL API anahtarınızı eklersiniz (ücretsiz anahtar ayda 500 bin karakter). Metin yalnızca Çevir'e bastığınızda DeepL'e gönderilir. |
 | **Vurgular** | Metni sarı, yeşil, pembe veya mavi ile işaretleyin. Vurgular sayfa bazında saklanır, sayfaya döndüğünüzde geri gelir. |
 | **Vurgular arası gezinme** | Yukarı/aşağı düğmeleriyle sayfadaki vurgular arasında atlayın, konum sayacı görünür. |
 | **Bağlantılar** | Seçim bir bağlantı içeriyorsa baloncuk "metni kopyala" ya da "bağlantıyı kopyala" seçeneği sunar. Sessizce kopyalama yapılmaz. |

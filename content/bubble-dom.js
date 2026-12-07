@@ -35,6 +35,9 @@ function initializeNotification() {
   const searchBtn = makeIconButton('notif-search-btn', api.i18n.getMessage('searchTitle'), [
     { d: ICONS.search }
   ]);
+  const translateBtn = makeIconButton('notif-translate-btn', api.i18n.getMessage('trAction'), [
+    { d: ICONS.translate }
+  ]);
   // Up/down between highlights; they sit in the pen's popover together with the colors
   const prevBtn = makeIconButton('notif-prev-btn', api.i18n.getMessage('hlPrevious'), [{ d: ICONS.up }]);
   const nextBtn = makeIconButton('notif-next-btn', api.i18n.getMessage('hlNext'), [{ d: ICONS.down }]);
@@ -97,6 +100,7 @@ function initializeNotification() {
   notificationElement.appendChild(copyBtn);
   notificationElement.appendChild(linkBtn);
   notificationElement.appendChild(searchBtn);
+  notificationElement.appendChild(translateBtn);
   notificationElement.appendChild(hlWrap);
   notificationElement.appendChild(gearBtn);
 
@@ -119,6 +123,12 @@ function initializeNotification() {
       const base = SEARCH_ENGINES[settings.searchEngine] || SEARCH_ENGINES.google;
       window.open(base + encodeURIComponent(currentSelectedText), '_blank', 'noopener,noreferrer');
     }
+  });
+
+  translateBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (translateCard) closeTranslateCard();
+    else if (currentSelectedText) openTranslateCard(currentSelectedText);
   });
 
   prevBtn.addEventListener('click', (e) => {
@@ -144,6 +154,7 @@ function initializeNotification() {
 
   gearBtn.addEventListener('click', (e) => {
     e.stopPropagation();
+    closeTranslateCard();
     if (settingsFrame) {
       closeSettingsPanel();
       return;

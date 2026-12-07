@@ -18,10 +18,35 @@ window.addEventListener('message', (e) => {
 document.addEventListener('mousedown', (e) => {
   if (!notificationElement) return;
   const path = e.composedPath();
-  if (path.includes(notificationElement) || (settingsFrame && path.includes(settingsFrame))) return;
+  if (path.includes(notificationElement) || (settingsFrame && path.includes(settingsFrame)) ||
+    (translateCard && path.includes(translateCard))) return;
   closeSettingsPanel();
   hideNotification();
 }, true);
+
+// Zooming and window resizing move the text: the bubble, the panel and the translation card follow
+let relayoutUntil = 0; // Scroll events before this time are side effects of a resize
+const viewportKey = () => `${window.innerWidth}x${window.innerHeight}x${window.devicePixelRatio}`;
+let lastViewport = viewportKey();
+
+function relayoutOverlays() {
+  lastViewport = viewportKey();
+  relayoutUntil = Date.now() + 400;
+  if (!bubbleActive || bubbleOffscreen) return;
+  const hit = hitHighlightId && hlEntries.get(hitHighlightId);
+  const rect = hit ? hit.range.getBoundingClientRect() : getSelectedText().rect;
+  if (rect) {
+    lastPointer = null; // The stored cursor position is stale
+    positionNotification(rect);
+  }
+  relayoutSettingsPanel();
+  if (translateCard) {
+    translateLines = translatedTextRects();
+    placeTranslateCard();
+  }
+}
+
+window.addEventListener('resize', relayoutOverlays, { passive: true });
 
 // Scrolling closes the panel and the bubble follows the selection. While the selected text is
 // off-screen the bubble is hidden and its timer paused; it resumes when the text scrolls back.
@@ -31,7 +56,13 @@ document.addEventListener('scroll', () => {
     return;
   }
   if (!bubbleActive) return;
+  // Zooming also scrolls the page; that must not close anything
+  if (viewportKey() !== lastViewport || Date.now() < relayoutUntil) {
+    relayoutOverlays();
+    return;
+  }
   closeSettingsPanel();
+  closeTranslateCard();
   let text;
   let rect;
   const hit = hitHighlightId && hlEntries.get(hitHighlightId);
@@ -67,7 +98,9 @@ document.addEventListener('scroll', () => {
 }, { capture: true, passive: true });
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeSettingsPanel();
+  if (e.key !== 'Escape') return;
+  closeSettingsPanel();
+  closeTranslateCard();
 });
 
 // Toolbar popup messages; only the top frame answers

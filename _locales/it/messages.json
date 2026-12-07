@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Traduci (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "Inserisci la tua chiave API DeepL (una chiave gratuita offre 500.000 caratteri/mese). La chiave resta su questo dispositivo; il testo viene inviato a DeepL solo quando premi Traduci."
+  },
+  "trKeyLabel": {
+    "message": "Chiave API DeepL"
+  },
+  "trSave": {
+    "message": "Salva"
+  },
+  "trLangLabel": {
+    "message": "Lingua di destinazione"
+  },
+  "trAction": {
+    "message": "Traduci"
+  },
+  "trRemoveKey": {
+    "message": "Rimuovi chiave"
+  },
+  "trErrPermission": {
+    "message": "Accesso a DeepL non concesso. Riprova dall'icona Pasteur nella barra degli strumenti."
+  },
+  "trErrInvalidKey": {
+    "message": "La chiave API non è valida."
+  },
+  "trErrQuota": {
+    "message": "Quota mensile di caratteri esaurita."
+  },
+  "trErrTooMany": {
+    "message": "Troppe richieste, attendi un momento."
+  },
+  "trErrNetwork": {
+    "message": "Errore di rete, controlla la connessione."
+  },
+  "trErrFailed": {
+    "message": "Traduzione non riuscita."
+  },
+  "trKeySaved": {
+    "message": "Chiave salvata."
+  },
+  "trNoKey": {
+    "message": "Aggiungi prima la tua chiave API DeepL nelle impostazioni."
+  },
+  "trOpenSettings": {
+    "message": "Apri impostazioni"
+  },
+  "trLoading": {
+    "message": "Traduzione…"
+  },
+  "trClose": {
+    "message": "Chiudi"
   }
 }

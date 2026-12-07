@@ -63,7 +63,7 @@ header h1 { font-size: 14px; font-weight: 600; margin: 0; flex: 1; letter-spacin
 label { display: flex; flex-direction: column; gap: 4px; }
 .full { margin-top: 10px; }
 
-input[type="number"], select, textarea {
+input[type="number"], input[type="password"], select, textarea {
   font: inherit;
   width: 100%;
   padding: 7px 9px;
@@ -104,6 +104,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 }
 .btn.icon svg { width: 18px; height: 18px; fill: currentColor; }
 .nav-group { display: flex; gap: 6px; }
+#trSetup input { margin-top: 8px; }
+#trSetup .btn { width: 100%; }
+#translateCard .row.full { padding-top: 0; border-top: 0; }
+#trMsg { color: #ff8a80; margin-top: 8px; }
 .btn.danger { color: #ff8a80; border-color: rgba(255, 138, 128, 0.4); }
 .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 

@@ -59,6 +59,7 @@ function hideNotification() {
   bubbleActive = false;
   bubbleOffscreen = false;
   hitHighlightId = null;
+  closeTranslateCard();
   if (notificationElement) notificationElement.classList.replace('show', 'hide');
 }
 
@@ -66,6 +67,7 @@ function hideNotification() {
 function showStatusNotification(rect, type, via = 'text') {
   initializeNotification();
   if (!notificationElement) return;
+  closeTranslateCard(); // It belongs to the previous selection
 
   const textSpan = notificationElement.querySelector('.notif-text');
 

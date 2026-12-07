@@ -173,5 +173,59 @@
         "content": "$2"
       }
     }
+  },
+  "trTitle": {
+    "message": "Übersetzen (DeepL)"
+  },
+  "trKeyHint": {
+    "message": "Gib deinen DeepL-API-Schlüssel ein (ein kostenloser Schlüssel bietet 500.000 Zeichen/Monat). Der Schlüssel bleibt auf diesem Gerät; Text wird nur beim Klick auf Übersetzen an DeepL gesendet."
+  },
+  "trKeyLabel": {
+    "message": "DeepL-API-Schlüssel"
+  },
+  "trSave": {
+    "message": "Speichern"
+  },
+  "trLangLabel": {
+    "message": "Zielsprache"
+  },
+  "trAction": {
+    "message": "Übersetzen"
+  },
+  "trRemoveKey": {
+    "message": "Schlüssel entfernen"
+  },
+  "trErrPermission": {
+    "message": "Zugriff auf DeepL wurde nicht erteilt. Versuche es über das Pasteur-Symbol in der Symbolleiste."
+  },
+  "trErrInvalidKey": {
+    "message": "Der API-Schlüssel ist ungültig."
+  },
+  "trErrQuota": {
+    "message": "Monatliches Zeichenkontingent aufgebraucht."
+  },
+  "trErrTooMany": {
+    "message": "Zu viele Anfragen, bitte kurz warten."
+  },
+  "trErrNetwork": {
+    "message": "Netzwerkfehler, prüfe deine Verbindung."
+  },
+  "trErrFailed": {
+    "message": "Übersetzung fehlgeschlagen."
+  },
+  "trKeySaved": {
+    "message": "Schlüssel gespeichert."
+  },
+  "trNoKey": {
+    "message": "Füge zuerst in den Einstellungen deinen DeepL-API-Schlüssel hinzu."
+  },
+  "trOpenSettings": {
+    "message": "Einstellungen öffnen"
+  },
+  "trLoading": {
+    "message": "Wird übersetzt…"
+  },
+  "trClose": {
+    "message": "Schließen"
   }
 }
