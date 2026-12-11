@@ -12,142 +12,176 @@
     <input type="checkbox" id="enabled" class="switch" data-i18n-label="optEnabled">
   </header>
 
-  <section id="unlockCard" class="card warn" hidden>
-    <div class="row">
-      <div class="label" data-i18n="unlockBlocked"></div>
-      <button id="unlockNow" class="btn" data-i18n="unlockNow"></button>
-    </div>
-  </section>
-
-  <section id="translateCard" class="card">
-    <label>
-      <span class="sub" data-i18n="trLangLabel"></span>
-      <select id="trLang"></select>
-    </label>
-    <div id="trSetup" class="full" hidden>
-      <div class="sub" data-i18n="trKeyHint"></div>
-      <input type="password" id="trKey" autocomplete="off" spellcheck="false" data-i18n-label="trKeyLabel">
-      <button id="trSave" class="btn full" data-i18n="trSave"></button>
-    </div>
-    <div id="trSaved" class="row full" hidden>
-      <span class="sub" data-i18n="trKeySaved"></span>
-      <button id="trRemoveKey" class="btn" data-i18n="trRemoveKey"></button>
-    </div>
-    <div id="trMsg" class="sub" role="alert" hidden></div>
-  </section>
-
-  <section class="card site">
-    <div>
-      <div class="label" data-i18n="popupDisableSite"></div>
-      <div id="siteHost" class="sub"></div>
-    </div>
-    <input type="checkbox" id="disableSite" class="switch" data-i18n-label="popupDisableSite">
-  </section>
-
-  <section class="card">
-    <div class="row">
-      <div>
-        <div class="label" data-i18n="optAutoCopy"></div>
-        <div class="sub" data-i18n="optAutoCopyHint"></div>
+  <main id="home">
+    <section id="unlockCard" class="card warn" hidden>
+      <div class="row">
+        <div class="label" data-i18n="unlockBlocked"></div>
+        <button id="unlockNow" class="btn" data-i18n="unlockNow"></button>
       </div>
-      <input type="checkbox" id="autoCopy" class="switch" data-i18n-label="optAutoCopy">
-    </div>
-    <div class="row">
-      <div class="label" data-i18n="optCopyInFields"></div>
-      <input type="checkbox" id="copyInFields" class="switch" data-i18n-label="optCopyInFields">
-    </div>
-    <div class="row">
-      <div>
-        <div class="label" data-i18n="optUnlockPage"></div>
-        <div class="sub" data-i18n="optUnlockPageHint"></div>
-      </div>
-      <input type="checkbox" id="unlockPage" class="switch" data-i18n-label="optUnlockPage">
-    </div>
-  </section>
+    </section>
 
-  <section class="card">
-    <div class="grid">
-      <label>
-        <span class="sub" data-i18n="optDuration"></span>
-        <input type="number" id="duration" min="500" max="10000" step="100">
-      </label>
-      <label>
-        <span class="sub" data-i18n="optMinLength"></span>
-        <input type="number" id="minLength" min="1" max="50">
-      </label>
+    <input type="search" id="featSearch" class="search" autocomplete="off" spellcheck="false">
+
+    <div id="pinnedWrap">
+      <div class="group-title" data-i18n="pinnedTitle"></div>
+      <div id="pinned" class="tiles"></div>
     </div>
-    <label class="full">
-      <span class="sub" data-i18n="optSearchEngine"></span>
-      <select id="searchEngine">
-        <option value="google">Google</option>
-        <option value="duckduckgo">DuckDuckGo</option>
-        <option value="bing">Bing</option>
-        <option value="yandex">Yandex</option>
-      </select>
-    </label>
-    <label class="full">
-      <span class="sub" data-i18n="optPosition"></span>
-      <select id="position">
-        <option value="above" data-i18n="posAbove"></option>
-        <option value="below" data-i18n="posBelow"></option>
-        <option value="cursor" data-i18n="posCursor"></option>
-        <option value="top-left" data-i18n="posTopLeft"></option>
-        <option value="top-right" data-i18n="posTopRight"></option>
-        <option value="bottom-left" data-i18n="posBottomLeft"></option>
-        <option value="bottom-right" data-i18n="posBottomRight"></option>
-        <option value="custom" data-i18n="posCustom"></option>
-      </select>
-    </label>
-    <div id="customOffset" hidden>
-      <div class="grid full">
-        <label>
-          <span class="sub" data-i18n="optOffsetX"></span>
-          <input type="number" id="offsetX" min="-1000" max="1000" step="5">
+
+    <div id="featList"></div>
+    <div id="featEmpty" class="sub empty" data-i18n="searchNoResults" hidden></div>
+
+    <section class="card site">
+      <div>
+        <div class="label" data-i18n="popupDisableSite"></div>
+        <div id="siteHost" class="sub"></div>
+      </div>
+      <input type="checkbox" id="disableSite" class="switch" data-i18n-label="popupDisableSite">
+    </section>
+  </main>
+
+  <div id="detail" hidden>
+    <div class="detail-head">
+      <button id="back" class="btn icon" data-i18n-label="backAction">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 16.59 10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg>
+      </button>
+      <h2 id="detailTitle"></h2>
+    </div>
+
+    <div class="page" data-page="copy" hidden>
+      <section class="card">
+        <div class="row">
+          <div>
+            <div class="label" data-i18n="optAutoCopy"></div>
+            <div class="sub" data-i18n="optAutoCopyHint"></div>
+          </div>
+          <input type="checkbox" id="autoCopy" class="switch" data-i18n-label="optAutoCopy">
+        </div>
+        <div class="row">
+          <div class="label" data-i18n="optCopyInFields"></div>
+          <input type="checkbox" id="copyInFields" class="switch" data-i18n-label="optCopyInFields">
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="grid">
+          <label>
+            <span class="sub" data-i18n="optDuration"></span>
+            <input type="number" id="duration" min="500" max="10000" step="100">
+          </label>
+          <label>
+            <span class="sub" data-i18n="optMinLength"></span>
+            <input type="number" id="minLength" min="1" max="50">
+          </label>
+        </div>
+        <label class="full">
+          <span class="sub" data-i18n="optSearchEngine"></span>
+          <select id="searchEngine">
+            <option value="google">Google</option>
+            <option value="duckduckgo">DuckDuckGo</option>
+            <option value="bing">Bing</option>
+            <option value="yandex">Yandex</option>
+          </select>
         </label>
-        <label>
-          <span class="sub" data-i18n="optOffsetY"></span>
-          <input type="number" id="offsetY" min="-1000" max="1000" step="5">
+        <label class="full">
+          <span class="sub" data-i18n="optPosition"></span>
+          <select id="position">
+            <option value="above" data-i18n="posAbove"></option>
+            <option value="below" data-i18n="posBelow"></option>
+            <option value="cursor" data-i18n="posCursor"></option>
+            <option value="top-left" data-i18n="posTopLeft"></option>
+            <option value="top-right" data-i18n="posTopRight"></option>
+            <option value="bottom-left" data-i18n="posBottomLeft"></option>
+            <option value="bottom-right" data-i18n="posBottomRight"></option>
+            <option value="custom" data-i18n="posCustom"></option>
+          </select>
         </label>
-      </div>
-      <div class="sub" data-i18n="optOffsetHint"></div>
+        <div id="customOffset" hidden>
+          <div class="grid full">
+            <label>
+              <span class="sub" data-i18n="optOffsetX"></span>
+              <input type="number" id="offsetX" min="-1000" max="1000" step="5">
+            </label>
+            <label>
+              <span class="sub" data-i18n="optOffsetY"></span>
+              <input type="number" id="offsetY" min="-1000" max="1000" step="5">
+            </label>
+          </div>
+          <div class="sub" data-i18n="optOffsetHint"></div>
+        </div>
+      </section>
     </div>
-  </section>
 
-  <section class="card">
-    <label>
-      <span class="sub" data-i18n="highlightColorLabel"></span>
-      <select id="highlightColor">
-        <option value="yellow" data-i18n="colorYellow"></option>
-        <option value="green" data-i18n="colorGreen"></option>
-        <option value="pink" data-i18n="colorPink"></option>
-        <option value="blue" data-i18n="colorBlue"></option>
-      </select>
-    </label>
-    <div class="row full">
-      <div>
-        <div class="label" data-i18n="optHighlightsTitle"></div>
-        <div id="hlCount" class="sub"></div>
-      </div>
-      <button id="hlClear" class="btn" data-i18n="optHighlightsClear" disabled></button>
+    <div class="page" data-page="highlight" hidden>
+      <section class="card">
+        <label>
+          <span class="sub" data-i18n="highlightColorLabel"></span>
+          <select id="highlightColor">
+            <option value="yellow" data-i18n="colorYellow"></option>
+            <option value="green" data-i18n="colorGreen"></option>
+            <option value="pink" data-i18n="colorPink"></option>
+            <option value="blue" data-i18n="colorBlue"></option>
+          </select>
+        </label>
+        <div class="row full">
+          <div>
+            <div class="label" data-i18n="optHighlightsTitle"></div>
+            <div id="hlCount" class="sub"></div>
+          </div>
+          <button id="hlClear" class="btn" data-i18n="optHighlightsClear" disabled></button>
+        </div>
+        <div class="row">
+          <span id="hlPos" class="sub"></span>
+          <div class="nav-group">
+            <button id="hlPrev" class="btn icon" data-i18n-label="hlPrevious" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+            </button>
+            <button id="hlNext" class="btn icon" data-i18n-label="hlNext" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
     </div>
-    <div class="row">
-      <span id="hlPos" class="sub"></span>
-      <div class="nav-group">
-        <button id="hlPrev" class="btn icon" data-i18n-label="hlPrevious" disabled>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
-        </button>
-        <button id="hlNext" class="btn icon" data-i18n-label="hlNext" disabled>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-      </div>
-    </div>
-  </section>
 
-  <details class="card">
-    <summary data-i18n="optExcludedTitle"></summary>
-    <textarea id="excludedSites" rows="4" placeholder="example.com"></textarea>
-    <div class="sub" data-i18n="optExcludedHint"></div>
-  </details>
+    <div class="page" data-page="translate" hidden>
+      <section id="translateCard" class="card">
+        <label>
+          <span class="sub" data-i18n="trLangLabel"></span>
+          <select id="trLang"></select>
+        </label>
+        <div id="trSetup" class="full" hidden>
+          <div class="sub" data-i18n="trKeyHint"></div>
+          <input type="password" id="trKey" autocomplete="off" spellcheck="false" data-i18n-label="trKeyLabel">
+          <button id="trSave" class="btn full" data-i18n="trSave"></button>
+        </div>
+        <div id="trSaved" class="row full" hidden>
+          <span class="sub" data-i18n="trKeySaved"></span>
+          <button id="trRemoveKey" class="btn" data-i18n="trRemoveKey"></button>
+        </div>
+        <div id="trMsg" class="sub" role="alert" hidden></div>
+      </section>
+    </div>
+
+    <div class="page" data-page="unlock" hidden>
+      <section class="card">
+        <div class="row">
+          <div>
+            <div class="label" data-i18n="optUnlockPage"></div>
+            <div class="sub" data-i18n="optUnlockPageHint"></div>
+          </div>
+          <input type="checkbox" id="unlockPage" class="switch" data-i18n-label="optUnlockPage">
+        </div>
+      </section>
+    </div>
+
+    <div class="page" data-page="sites" hidden>
+      <section class="card">
+        <div class="label" data-i18n="optExcludedTitle"></div>
+        <textarea id="excludedSites" rows="4" placeholder="example.com"></textarea>
+        <div class="sub" data-i18n="optExcludedHint"></div>
+      </section>
+    </div>
+  </div>
 
   <script src="shared/settings.js"></script>
   <script src="shared/i18n.js"></script>
@@ -157,6 +191,8 @@
   <script src="popup/site.js"></script>
   <script src="popup/unlock.js"></script>
   <script src="popup/translate.js"></script>
+  <script src="popup/features.js"></script>
+  <script src="popup/home.js"></script>
   <script src="popup/main.js"></script>
 </body>
 </html>

@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Close"
+  },
+  "groupText": {
+    "message": "Text"
+  },
+  "groupPage": {
+    "message": "Page"
+  },
+  "groupGeneral": {
+    "message": "General"
+  },
+  "featCopy": {
+    "message": "Copying"
+  },
+  "featCopyDesc": {
+    "message": "Bubble, auto copy, search"
+  },
+  "featHighlight": {
+    "message": "Highlights"
+  },
+  "featHighlightDesc": {
+    "message": "Color, count, jump between"
+  },
+  "featTranslate": {
+    "message": "Translate"
+  },
+  "featTranslateDesc": {
+    "message": "Language and DeepL key"
+  },
+  "featUnlock": {
+    "message": "Unlock page"
+  },
+  "featUnlockDesc": {
+    "message": "Right click and selection on locked pages"
+  },
+  "featSites": {
+    "message": "Excluded sites"
+  },
+  "featSitesDesc": {
+    "message": "Sites where Pasteur stays off"
+  },
+  "searchPlaceholder": {
+    "message": "Search features"
+  },
+  "searchNoResults": {
+    "message": "No matching feature."
+  },
+  "pinnedTitle": {
+    "message": "Pinned"
+  },
+  "pinAction": {
+    "message": "Pin to top"
+  },
+  "unpinAction": {
+    "message": "Unpin"
+  },
+  "pinFull": {
+    "message": "Up to 6 pinned features."
+  },
+  "backAction": {
+    "message": "Back"
   }
 }

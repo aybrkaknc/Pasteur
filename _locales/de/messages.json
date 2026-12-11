@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Schließen"
+  },
+  "groupText": {
+    "message": "Text"
+  },
+  "groupPage": {
+    "message": "Seite"
+  },
+  "groupGeneral": {
+    "message": "Allgemein"
+  },
+  "featCopy": {
+    "message": "Kopieren"
+  },
+  "featCopyDesc": {
+    "message": "Blase, Auto-Kopie, Suche"
+  },
+  "featHighlight": {
+    "message": "Markierungen"
+  },
+  "featHighlightDesc": {
+    "message": "Farbe, Anzahl, Navigation"
+  },
+  "featTranslate": {
+    "message": "Übersetzen"
+  },
+  "featTranslateDesc": {
+    "message": "Sprache und DeepL-Schlüssel"
+  },
+  "featUnlock": {
+    "message": "Seite entsperren"
+  },
+  "featUnlockDesc": {
+    "message": "Rechtsklick und Auswahl auf gesperrten Seiten"
+  },
+  "featSites": {
+    "message": "Ausgeschlossene Seiten"
+  },
+  "featSitesDesc": {
+    "message": "Seiten, auf denen Pasteur aus bleibt"
+  },
+  "searchPlaceholder": {
+    "message": "Funktionen suchen"
+  },
+  "searchNoResults": {
+    "message": "Keine passende Funktion."
+  },
+  "pinnedTitle": {
+    "message": "Angeheftet"
+  },
+  "pinAction": {
+    "message": "Oben anheften"
+  },
+  "unpinAction": {
+    "message": "Lösen"
+  },
+  "pinFull": {
+    "message": "Maximal 6 angeheftete Funktionen."
+  },
+  "backAction": {
+    "message": "Zurück"
   }
 }

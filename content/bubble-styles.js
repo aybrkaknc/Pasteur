@@ -259,6 +259,9 @@ const TRANSLATE_STYLES = `
     z-index: 2147483646;
   }
   .tr-leader path { fill: none; stroke: #378add; stroke-width: 2; stroke-dasharray: 5 4; }
+  .tr-card { animation: tr-card-in 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+  @keyframes tr-card-in { from { opacity: 0; transform: translateY(6px) scale(0.98); } }
+  @media (prefers-reduced-motion: reduce) { .tr-card { animation: none; } }
   .tr-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .tr-langs { font-size: 12px; color: rgba(255, 255, 255, 0.6); }
   .tr-body { max-height: 40vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; margin: 4px 0; }

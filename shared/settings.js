@@ -17,7 +17,9 @@ const DEFAULT_SETTINGS = {
   offsetX: 0,
   offsetY: -50,
   highlightColor: 'yellow',
-  translateTarget: 'TR' // DeepL target language code; the API key is kept in storage.local, not here
+  translateTarget: 'TR', // DeepL target language code; the API key is kept in storage.local, not here
+  pinned: ['copy', 'highlight', 'translate'], // Feature ids shown as tiles on the popup home screen (max 6)
+  collapsedGroups: [] // Group ids folded in the popup feature list
 };
 
 // Solid colors for the UI (pen icon, color dots); page paint colors are in highlight.css

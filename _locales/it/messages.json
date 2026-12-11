@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Chiudi"
+  },
+  "groupText": {
+    "message": "Testo"
+  },
+  "groupPage": {
+    "message": "Pagina"
+  },
+  "groupGeneral": {
+    "message": "Generale"
+  },
+  "featCopy": {
+    "message": "Copia"
+  },
+  "featCopyDesc": {
+    "message": "Fumetto, copia automatica, ricerca"
+  },
+  "featHighlight": {
+    "message": "Evidenziazioni"
+  },
+  "featHighlightDesc": {
+    "message": "Colore, numero, navigazione"
+  },
+  "featTranslate": {
+    "message": "Traduci"
+  },
+  "featTranslateDesc": {
+    "message": "Lingua e chiave DeepL"
+  },
+  "featUnlock": {
+    "message": "Sblocca pagina"
+  },
+  "featUnlockDesc": {
+    "message": "Clic destro e selezione su pagine bloccate"
+  },
+  "featSites": {
+    "message": "Siti esclusi"
+  },
+  "featSitesDesc": {
+    "message": "Siti in cui Pasteur resta disattivato"
+  },
+  "searchPlaceholder": {
+    "message": "Cerca funzioni"
+  },
+  "searchNoResults": {
+    "message": "Nessuna funzione corrispondente."
+  },
+  "pinnedTitle": {
+    "message": "Fissate"
+  },
+  "pinAction": {
+    "message": "Fissa in alto"
+  },
+  "unpinAction": {
+    "message": "Rimuovi"
+  },
+  "pinFull": {
+    "message": "Massimo 6 funzioni fissate."
+  },
+  "backAction": {
+    "message": "Indietro"
   }
 }

@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Fermer"
+  },
+  "groupText": {
+    "message": "Texte"
+  },
+  "groupPage": {
+    "message": "Page"
+  },
+  "groupGeneral": {
+    "message": "Général"
+  },
+  "featCopy": {
+    "message": "Copie"
+  },
+  "featCopyDesc": {
+    "message": "Bulle, copie auto, recherche"
+  },
+  "featHighlight": {
+    "message": "Surlignages"
+  },
+  "featHighlightDesc": {
+    "message": "Couleur, nombre, navigation"
+  },
+  "featTranslate": {
+    "message": "Traduire"
+  },
+  "featTranslateDesc": {
+    "message": "Langue et clé DeepL"
+  },
+  "featUnlock": {
+    "message": "Débloquer la page"
+  },
+  "featUnlockDesc": {
+    "message": "Clic droit et sélection sur les pages verrouillées"
+  },
+  "featSites": {
+    "message": "Sites exclus"
+  },
+  "featSitesDesc": {
+    "message": "Sites où Pasteur reste désactivé"
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher une fonction"
+  },
+  "searchNoResults": {
+    "message": "Aucune fonction correspondante."
+  },
+  "pinnedTitle": {
+    "message": "Épinglées"
+  },
+  "pinAction": {
+    "message": "Épingler en haut"
+  },
+  "unpinAction": {
+    "message": "Détacher"
+  },
+  "pinFull": {
+    "message": "6 fonctions épinglées maximum."
+  },
+  "backAction": {
+    "message": "Retour"
   }
 }

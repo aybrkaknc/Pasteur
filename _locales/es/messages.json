@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Cerrar"
+  },
+  "groupText": {
+    "message": "Texto"
+  },
+  "groupPage": {
+    "message": "Página"
+  },
+  "groupGeneral": {
+    "message": "General"
+  },
+  "featCopy": {
+    "message": "Copiar"
+  },
+  "featCopyDesc": {
+    "message": "Burbuja, copia automática, búsqueda"
+  },
+  "featHighlight": {
+    "message": "Resaltados"
+  },
+  "featHighlightDesc": {
+    "message": "Color, cantidad, navegación"
+  },
+  "featTranslate": {
+    "message": "Traducir"
+  },
+  "featTranslateDesc": {
+    "message": "Idioma y clave de DeepL"
+  },
+  "featUnlock": {
+    "message": "Desbloquear página"
+  },
+  "featUnlockDesc": {
+    "message": "Clic derecho y selección en páginas bloqueadas"
+  },
+  "featSites": {
+    "message": "Sitios excluidos"
+  },
+  "featSitesDesc": {
+    "message": "Sitios donde Pasteur no actúa"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar funciones"
+  },
+  "searchNoResults": {
+    "message": "Ninguna función coincide."
+  },
+  "pinnedTitle": {
+    "message": "Fijadas"
+  },
+  "pinAction": {
+    "message": "Fijar arriba"
+  },
+  "unpinAction": {
+    "message": "Desfijar"
+  },
+  "pinFull": {
+    "message": "Máximo 6 funciones fijadas."
+  },
+  "backAction": {
+    "message": "Atrás"
   }
 }

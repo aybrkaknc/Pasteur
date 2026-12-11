@@ -227,5 +227,65 @@
   },
   "trClose": {
     "message": "Kapat"
+  },
+  "groupText": {
+    "message": "Metin"
+  },
+  "groupPage": {
+    "message": "Sayfa"
+  },
+  "groupGeneral": {
+    "message": "Genel"
+  },
+  "featCopy": {
+    "message": "Kopyalama"
+  },
+  "featCopyDesc": {
+    "message": "Balon, otomatik kopyalama, arama"
+  },
+  "featHighlight": {
+    "message": "Vurgular"
+  },
+  "featHighlightDesc": {
+    "message": "Renk, sayı, aralarında gezinme"
+  },
+  "featTranslate": {
+    "message": "Çeviri"
+  },
+  "featTranslateDesc": {
+    "message": "Dil ve DeepL anahtarı"
+  },
+  "featUnlock": {
+    "message": "Kilit açma"
+  },
+  "featUnlockDesc": {
+    "message": "Kilitli sayfalarda sağ tık ve seçim"
+  },
+  "featSites": {
+    "message": "Hariç tutulan siteler"
+  },
+  "featSitesDesc": {
+    "message": "Pasteur'ün çalışmadığı siteler"
+  },
+  "searchPlaceholder": {
+    "message": "Özellik ara"
+  },
+  "searchNoResults": {
+    "message": "Eşleşen özellik yok."
+  },
+  "pinnedTitle": {
+    "message": "Sabitlenenler"
+  },
+  "pinAction": {
+    "message": "Üste sabitle"
+  },
+  "unpinAction": {
+    "message": "Sabitlemeyi kaldır"
+  },
+  "pinFull": {
+    "message": "En fazla 6 özellik sabitlenebilir."
+  },
+  "backAction": {
+    "message": "Geri"
   }
 }
